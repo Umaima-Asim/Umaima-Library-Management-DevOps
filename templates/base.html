@@ -1,20 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Library Management System</title>
+    <title>Readers' Corner | Library Management System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <header class="site-header">
         <div class="container">
-            <h1>Library Management System</h1>
+            <h1>Readers' Corner Library</h1>
+            <p>Your Gateway to Knowledge and Imagination</p>
+            <p>Library Management System</p>
         </div>
     </header>
 
     <main class="container">
-        {# Show flash messages (success or error) on every page. #}
         {% with messages = get_flashed_messages(with_categories=true) %}
             {% for category, message in messages %}
             <div class="alert alert-{{ category }}">{{ message }}</div>
